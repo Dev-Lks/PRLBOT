@@ -1,0 +1,14 @@
+{
+  "name": "plr-price-alert",
+  "version": "1.0.0",
+  "description": "Discord price alerts for WPRL/PLR via DexScreener",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node src/index.js --once"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

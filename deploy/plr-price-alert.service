@@ -1,0 +1,23 @@
+[Unit]
+Description=PLR/WPRL price alert bot (Discord)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=plrbot
+WorkingDirectory=/opt/plr-price-alert
+EnvironmentFile=/opt/plr-price-alert/.env
+ExecStart=/usr/bin/node src/index.js
+Restart=always
+RestartSec=10
+
+# Hardening básico
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/plr-price-alert
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
