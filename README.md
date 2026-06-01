@@ -88,3 +88,4 @@ cd C:\Users\notmele\plr-price-alert
 copy .env.example .env
 node src/index.js
 ```
+# PRLBOT
