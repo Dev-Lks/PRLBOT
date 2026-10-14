@@ -4,6 +4,8 @@ Bot leve que monitora o preço do **WPRL (Wrapped Pearl / PLR)** no Uniswap via 
 
 Zero dependências npm — só Node.js 18+.
 
+> English: lightweight Node.js bot that watches the WPRL/PLR price on Uniswap via DexScreener and posts a Discord embed when the price looks good. Zero npm dependencies.
+
 ## O que ele faz
 
 - Monitora só **PLR (WPRL)** no par USDC/Ethereum
@@ -88,4 +90,3 @@ cd C:\Users\notmele\plr-price-alert
 copy .env.example .env
 node src/index.js
 ```
-# PRLBOT
